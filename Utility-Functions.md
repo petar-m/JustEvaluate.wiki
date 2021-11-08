@@ -21,10 +21,6 @@ evaluator.FinctionsRegistry.AddLogical();
 |BetweenLeftInclusive|x, y, z|Returns 1 if `x` is grater than or equal to `y` and less than `z`, 0 otherwise. 
 |BetweenRightInclusive|x, y, z|Returns 1 if `x` is grater than `y` and less than or equal to `z`, 0 otherwise. 
 |BetweenInclusive|x, y, z|Returns 1 if `x` is grater than or equal to `y` and less than or equal to `z`, 0 otherwise. 
-|Or|x, y|Returns 1 if any of `x`, `y` is different than 0, 0 otherwise.
-|Or|x, y, z|Returns 1 if any of `x`, `y`, `z` is different than 0, 0 otherwise.
-|And|x, y|Returns 1 if all of `x`, `y` are different than 0, 0 otherwise.
-|And|x, y, z|Returns 1 if all of `x`, `y`, `z` are different than 0, 0 otherwise.
 |If|x, y, z|Returns `y` if `x` is different than 0, `y` otherwise.
 
 
