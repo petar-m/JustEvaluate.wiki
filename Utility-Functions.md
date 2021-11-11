@@ -10,12 +10,6 @@ evaluator.FinctionsRegistry.AddLogical();
 
 |name|parameters|description
 |--|--|--|
-|GreaterThan|x, y|Returns 1 if `x` is grater than `y`, 0 otherwise. 
-|GreaterThanOrEqual|x, y|Returns 1 if `x` is grater than or equal to `y`, 0 otherwise. 
-|LessThan|x, y|Returns 1 if `x` is less than `y`, 0 otherwise.
-|LessThanOrEqual|x|Returns 1 if `x` is less than or equal to `y`, 0 otherwise. 
-|EqualTo|x, y|Returns 1 if `x` is equal to `y`, 0 otherwise. 
-|NotEqualTo|x, y|Returns 1 if `x` is not equal to `y`, 0 otherwise. 
 |Not|x|Returns 1 if `x` is 0, 1 otherwise.
 |Between|x, y, z|Returns 1 if `x` is grater than `y` and less than `z`, 0 otherwise. 
 |BetweenLeftInclusive|x, y, z|Returns 1 if `x` is grater than or equal to `y` and less than `z`, 0 otherwise. 
