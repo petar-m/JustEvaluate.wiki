@@ -5,23 +5,6 @@
 |Not|x|Returns 1 if `x` is 0, 1 otherwise.
 |If|x, y, z|Returns `y` if `x` is different than 0, `y` otherwise.
 
-## Logical  
-Logical operation functions.
-
-```csharp
-// register when creating the registry
-new FunctionsRegistry().AddLogical();
-// or afterwards using the Evaluator instance
-evaluator.FinctionsRegistry.AddLogical();
-```    
-
-|name|parameters|description
-|--|--|--|
-|Between|x, y, z|Returns 1 if `x` is grater than `y` and less than `z`, 0 otherwise. 
-|BetweenLeftInclusive|x, y, z|Returns 1 if `x` is grater than or equal to `y` and less than `z`, 0 otherwise. 
-|BetweenRightInclusive|x, y, z|Returns 1 if `x` is grater than `y` and less than or equal to `z`, 0 otherwise. 
-|BetweenInclusive|x, y, z|Returns 1 if `x` is grater than or equal to `y` and less than or equal to `z`, 0 otherwise. 
-
 ## Math  
 Some methods from `System.Math`.
 
