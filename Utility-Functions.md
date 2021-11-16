@@ -2,7 +2,7 @@
 
 |name|parameters|description
 |--|--|--|
-|Not|x|Returns 1 if `x` is 0, 1 otherwise.
+|Not|x|Returns 1 if `x` is 0, 0 otherwise.
 |If|x, y, z|Returns `y` if `x` is different than 0, `y` otherwise.
 
 ## Math  
